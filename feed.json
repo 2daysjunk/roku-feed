@@ -5,10 +5,10 @@
   "movies": [
     {
       "id": "video1",
-      "title": "Episode 1",
-      "shortDescription": "My first Roku video",
+      "title": "2025 Spin Awards Commercial",
+      "shortDescription": "2025 Spin Awards Commercial",
       "longDescription": "My first Roku video hosted on Backblaze B2",
-      "thumbnail": "https://via.placeholder.com/540x810.png",
+      "thumbnail": "https://f005.backblazeb2.com/file/SpinTV/thumbnails/spin2025comm.png",
       "releaseDate": "2025",
       "genres": ["Entertainment"],
       "content": {
